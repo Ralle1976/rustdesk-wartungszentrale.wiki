@@ -22,13 +22,13 @@ Selbstgehostete Open-Source-Verwaltungsschicht („eigene Pro-Alternative“ unt
 
 ## Wiki-Navigation
 
-- [[Installation-und-Start|Installation & Start]] — Lokale Entwicklung, Tests & Build-Einstieg
-- [[OneClick-Installer-Anleitung|Windows 1-Klick-EXEs]] — Native C++17-Installer (`Wartung-Spontan.exe`, `Wartung-Festzugang-*.exe`) & Signierung
-- [[Server-Stack-Deployment|Server-Stack (hbbs/hbbr)]] — From-Source-Server-Betrieb, Backups & Relay-Alarme
-- [[Konsole-Deployment|Konsole-Stack (Docker)]] — Container-Deployment mit Traefik & DB-Bootstrap
-- [[Architektur-und-Module|Architektur-Überblick]] — Schichten, API-Endpunkte, DB-Schema & RBAC
-- [[Architektur-Details|Architektur-Details]] — Datenfluss-Diagramm, Zwei-Host- & Zonen-Trennung, Hash-Ledger
-- [[Enterprise-Admin-und-SSO|Enterprise-Admin & SSO]] — RBAC-Matrix & OIDC-Domain-SSO (Entra ID, ADFS, Keycloak)
-- [[Support-und-Betriebshandbuch|Support- & Betriebshandbuch]] — Kundenpakete wählen, Support-Alltag & Troubleshooting
-- [[Qualitaet-und-Sicherheit|Qualität & Tests]] — Sicherheitsgarantien, Test-Suiten & Zero-Leak-Gate
-- [[Security-Policy|Security Policy]] — Unterstützte Komponenten & Schwachstellenmeldung
+- [Installation & Start](Installation-und-Start) — Lokale Entwicklung, Tests & Build-Einstieg
+- [Windows 1-Klick-EXEs](OneClick-Installer-Anleitung) — Native C++17-Installer (`Wartung-Spontan.exe`, `Wartung-Festzugang-*.exe`) & Signierung
+- [Server-Stack (hbbs/hbbr)](Server-Stack-Deployment) — From-Source-Server-Betrieb, Backups & Relay-Alarme
+- [Konsole-Stack (Docker)](Konsole-Deployment) — Container-Deployment mit Traefik & DB-Bootstrap
+- [Architektur-Überblick](Architektur-und-Module) — Schichten, API-Endpunkte, DB-Schema & RBAC
+- [Architektur-Details](Architektur-Details) — Datenfluss-Diagramm, Zwei-Host- & Zonen-Trennung, Hash-Ledger
+- [Enterprise-Admin & SSO](Enterprise-Admin-und-SSO) — RBAC-Matrix & OIDC-Domain-SSO (Entra ID, ADFS, Keycloak)
+- [Support- & Betriebshandbuch](Support-und-Betriebshandbuch) — Kundenpakete wählen, Support-Alltag & Troubleshooting
+- [Qualität & Tests](Qualitaet-und-Sicherheit) — Sicherheitsgarantien, Test-Suiten & Zero-Leak-Gate
+- [Security Policy](Security-Policy) — Unterstützte Komponenten & Schwachstellenmeldung

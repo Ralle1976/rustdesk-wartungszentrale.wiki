@@ -36,7 +36,7 @@ docker compose up -d console
 | `ADDRESS_TAG_KEY` | 64-Zeichen-Hex-Schlüssel zur Pseudonymisierung von Client-/Peer-IP-Tags |
 | `POSTGRES_SUPERPASS`, `WARTUNG_OWNER_PASS`, `WARTUNG_APP_PASS` | Getrennte Zugangsdaten (`db/roles.sql`, `scram-sha-256`) |
 
-Optionale `SSO_*`-Variablen für OIDC-Domain-SSO sind unter [[Enterprise-Admin-und-SSO]] dokumentiert.
+Optionale `SSO_*`-Variablen für OIDC-Domain-SSO sind unter [Enterprise-Admin-und-SSO](Enterprise-Admin-und-SSO) dokumentiert.
 
 ## Verwaltungs-CLI im `cli`-Container
 

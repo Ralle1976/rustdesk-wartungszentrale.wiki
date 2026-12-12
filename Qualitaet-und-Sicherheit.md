@@ -1,6 +1,6 @@
 # Qualität, Tests & Sicherheit
 
-Übersicht über die kryptografischen, datenbankseitigen und betrieblichen Sicherheitsgarantien sowie die reproduzierbaren Test- und Hygiene-Gates der RustDesk Wartungszentrale. Siehe ergänzend [[Security-Policy]] und [[Architektur-Details]].
+Übersicht über die kryptografischen, datenbankseitigen und betrieblichen Sicherheitsgarantien sowie die reproduzierbaren Test- und Hygiene-Gates der RustDesk Wartungszentrale. Siehe ergänzend [Security-Policy](Security-Policy) und [Architektur-Details](Architektur-Details).
 
 ---
 

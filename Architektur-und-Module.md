@@ -1,6 +1,6 @@
 # Architektur & Module
 
-Kompakter Überblick über Schichten, Schnittstellen und Datenmodell. Für das Komponenten-Diagramm und detaillierte Sicherheitsgrenzen siehe [[Architektur-Details]].
+Kompakter Überblick über Schichten, Schnittstellen und Datenmodell. Für das Komponenten-Diagramm und detaillierte Sicherheitsgrenzen siehe [Architektur-Details](Architektur-Details).
 
 ## 1. Unveränderte Upstream-Kerne + eigene Verwaltungsschicht
 - **Kein Client-/Server-Fork:** Der offizielle RustDesk-Client (`v1.5.3`, SHA-256 geprüft) und `hbbs`/`hbbr` (`v1.1.16`, Commit-gepinnt via `deploy/rustdesk-server/build/pins.txt`) laufen unverändert (AGPL-3.0).
@@ -20,4 +20,4 @@ Kompakter Überblick über Schichten, Schnittstellen und Datenmodell. Für das K
 ## 4. Datenmodell, Hash-Ledger & RBAC
 - **Prisma-Modelle (`console/prisma/schema.prisma`):** `tenant`, `device`, `person`, `sso_identity`, `passkey`, `console_session`, `invitation`, `recovery_code`.
 - **Raw-SQL-Ledger (`public.ledger_entry`) & Sicht `verbindung`:** Jede Sitzung, Gerätezuordnung und jeder Export wird über `SHA-256(Vorgänger-Hash + Nutzlast)` verkettet und über das externe Anker-Volume (`ANCHOR_FILE`) prüfbar gemacht.
-- **Rollenmodell (DB-Werte):** `owner`, `admin`, `technician`, `auditor` (*Auditor mit Export*), `observer` (*Auditor ohne Export*). Passkey/WebAuthn ist Standard; OIDC-Domain-SSO (PKCE `S256`) schaltet sich bei gesetzten `SSO_*`-Variablen additiv zu (siehe [[Enterprise-Admin-und-SSO]]).
+- **Rollenmodell (DB-Werte):** `owner`, `admin`, `technician`, `auditor` (*Auditor mit Export*), `observer` (*Auditor ohne Export*). Passkey/WebAuthn ist Standard; OIDC-Domain-SSO (PKCE `S256`) schaltet sich bei gesetzten `SSO_*`-Variablen additiv zu (siehe [Enterprise-Admin-und-SSO](Enterprise-Admin-und-SSO)).

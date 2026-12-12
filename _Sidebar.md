@@ -1,13 +1,13 @@
 **RustDesk Wartungszentrale Wiki**
 
-- [[Home]]
-- [[Installation-und-Start|Installation & Start]]
-- [[OneClick-Installer-Anleitung|Windows 1-Klick-EXEs]]
-- [[Server-Stack-Deployment|Server-Stack (hbbs/hbbr)]]
-- [[Konsole-Deployment|Konsole-Stack (Docker)]]
-- [[Architektur-und-Module|Architektur-Überblick]]
-- [[Architektur-Details|Architektur-Details]]
-- [[Enterprise-Admin-und-SSO|Enterprise-Admin & SSO]]
-- [[Support-und-Betriebshandbuch|Support- & Betriebshandbuch]]
-- [[Qualitaet-und-Sicherheit|Qualität & Tests]]
-- [[Security-Policy|Security Policy]]
+- [Home](Home)
+- [Installation & Start](Installation-und-Start)
+- [Windows 1-Klick-EXEs](OneClick-Installer-Anleitung)
+- [Server-Stack (hbbs/hbbr)](Server-Stack-Deployment)
+- [Konsole-Stack (Docker)](Konsole-Deployment)
+- [Architektur-Überblick](Architektur-und-Module)
+- [Architektur-Details](Architektur-Details)
+- [Enterprise-Admin & SSO](Enterprise-Admin-und-SSO)
+- [Support- & Betriebshandbuch](Support-und-Betriebshandbuch)
+- [Qualität & Tests](Qualitaet-und-Sicherheit)
+- [Security Policy](Security-Policy)

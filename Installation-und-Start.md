@@ -12,8 +12,8 @@ npm --prefix console run build   # Strict TypeScript & Next.js 16 Production-Bui
 ```
 
 ## 2. Server-Stack & Konsole per Docker Compose betreiben
-- **RustDesk Server (`hbbs`/`hbbr` `1.1.16`):** siehe [[Server-Stack-Deployment]] (`deploy/rustdesk-server/`)
-- **Konsole (`console/` + PostgreSQL 16):** siehe [[Konsole-Deployment]] (`deploy/console-stack/`)
+- **RustDesk Server (`hbbs`/`hbbr` `1.1.16`):** siehe [Server-Stack-Deployment](Server-Stack-Deployment) (`deploy/rustdesk-server/`)
+- **Konsole (`console/` + PostgreSQL 16):** siehe [Konsole-Deployment](Konsole-Deployment) (`deploy/console-stack/`)
 
 ## 3. Native Windows 1-Klick-EXEs bauen (C++17 / CMake)
 Voraussetzungen: MSVC C++17 Toolset (VS 2022 BuildTools) + Windows SDK, CMake `>= 3.20`, Node.js `>= 20`.
@@ -33,4 +33,4 @@ node deploy/one-click-builder/build-oneclick.mjs `
   --embed-binary ".\downloads\rustdesk-1.5.3-x86_64.exe"
 ```
 
-Details zu Profilen, Hardening, QR-Setup, Linux-1-Klick und Authenticode-Signatur über `signtool.exe` stehen unter [[OneClick-Installer-Anleitung]]. Alle Test- und Hygiene-Kommandos sind in [[Qualitaet-und-Sicherheit]] zusammengefasst.
+Details zu Profilen, Hardening, QR-Setup, Linux-1-Klick und Authenticode-Signatur über `signtool.exe` stehen unter [OneClick-Installer-Anleitung](OneClick-Installer-Anleitung). Alle Test- und Hygiene-Kommandos sind in [Qualitaet-und-Sicherheit](Qualitaet-und-Sicherheit) zusammengefasst.

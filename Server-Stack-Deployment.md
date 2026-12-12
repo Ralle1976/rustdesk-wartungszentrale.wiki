@@ -184,7 +184,7 @@ Am Desktop-Client gibt es keinen Scanner. Dort das Kundenpaket benutzen.
 
 ### Kunden-PC einrichten
 
-Dafür das Kundenpaket nutzen: `deploy/customer-package/` (oder für Windows bevorzugt die nativen C++17-1-Klick-EXEs unter [[OneClick-Installer-Anleitung]]). Es installiert, trägt Server und Schlüssel ein, härtet das Gerät und setzt ein zufälliges dauerhaftes Passwort. `Install-RustDesk.cmd` richtet einen Arbeitsplatz ein (jede Verbindung wird am Gerät bestätigt), `Install-RustDesk-Server.cmd` einen Server (unbeaufsichtigt mit Passwort).
+Dafür das Kundenpaket nutzen: `deploy/customer-package/` (oder für Windows bevorzugt die nativen C++17-1-Klick-EXEs unter [OneClick-Installer-Anleitung](OneClick-Installer-Anleitung)). Es installiert, trägt Server und Schlüssel ein, härtet das Gerät und setzt ein zufälliges dauerhaftes Passwort. `Install-RustDesk.cmd` richtet einen Arbeitsplatz ein (jede Verbindung wird am Gerät bestätigt), `Install-RustDesk-Server.cmd` einen Server (unbeaufsichtigt mit Passwort).
 
 Die Schritte einzeln von Hand (als Administrator, für einen Server):
 
