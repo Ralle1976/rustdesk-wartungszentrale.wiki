@@ -50,7 +50,7 @@ Quelltext zu genau dieser Fassung:
 
 Weil die Fassung unverändert ist, greift die Quelltext-Pflicht für modifizierte Fassungen (AGPL-3.0 §13) derzeit nicht. **Sobald am Quellcode etwas geändert wird** (auch ein Patch), muss den Nutzern, die das Programm über das Netz nutzen, der entsprechende Quelltext angeboten werden. Der Lizenztext und die Herkunftsangaben liegen im Image unter `/licenses/`.
 
-Ob für den Netzbetrieb gegenüber Kunden ein Quelltextangebot nötig ist, klärt der Anwalt, siehe `docs/vertrags-checkliste.md`.
+Ob für den Netzbetrieb gegenüber Kunden ein Quelltextangebot nötig ist, klärt der Anwalt, siehe die Vertrags-Checkliste (`docs/vertrags-checkliste` im Repository).
 
 ## Betrieb
 
@@ -63,7 +63,7 @@ docker compose restart
 ```
 
 - Update auf ein neues Release: `bash build/build.sh <tag>` auf dem Server ausführen, dann in beiden Instanzen `RUSTDESK_SERVER_VERSION` in `.env` anpassen und `docker compose up -d`.
-- Rollback: Das offizielle Image ist **kein Rollback-Ziel** (siehe „Image-Herkunft”). Ziel ist das vorher selbst gebaute Image. Dessen Digest vor jedem Update festhalten, `build/build.sh` hält ihn nicht fest: `docker image inspect rustdesk-server-local:<version> --format '{{.Id}}'`. Ein Image, dessen Tag neu gebaut wurde, ist nur über diesen Digest noch zu fassen: `docker tag <digest> rustdesk-server-local:rollback-<version>`, dann in beiden Instanzen `RUSTDESK_SERVER_VERSION=rollback-<version>` in `.env` eintragen und `docker compose up -d`. Im Notfall bleibt das offizielle Image der letzte Ausweg, nur mit dem Eigentümer (`docs/ausfallplan.md`, Fall 3, Schritt 6).
+- Rollback: Das offizielle Image ist **kein Rollback-Ziel** (siehe „Image-Herkunft”). Ziel ist das vorher selbst gebaute Image. Dessen Digest vor jedem Update festhalten, `build/build.sh` hält ihn nicht fest: `docker image inspect rustdesk-server-local:<version> --format '{{.Id}}'`. Ein Image, dessen Tag neu gebaut wurde, ist nur über diesen Digest noch zu fassen: `docker tag <digest> rustdesk-server-local:rollback-<version>`, dann in beiden Instanzen `RUSTDESK_SERVER_VERSION=rollback-<version>` in `.env` eintragen und `docker compose up -d`. Im Notfall bleibt das offizielle Image der letzte Ausweg, nur mit dem Eigentümer (Notfall- und Ausfallplan im Verzeichnis `docs/`, Fall 3, Schritt 6).
 - Entfernen: `docker compose down && rm -rf /docker/<instanz>`.
 - Beide Dienste laufen mit `-k _`: Clients ohne den öffentlichen Schlüssel werden abgewiesen.
 - Grenzen für das Relay, eingestellt am 2026-11-24: 16 MB/s je Verbindung, höchstens 32 MB/s je Verbindung, 100 MB/s insgesamt. Werte in `.env` (`LIMIT_SPEED`, `SINGLE_BANDWIDTH`, `TOTAL_BANDWIDTH`), Vorgaben stehen in der Compose-Vorlage. Die Einheit ist Megabyte pro Sekunde: der Server rechnet den Wert mit 1024 × 1024, „Mb/s" wäre um den Faktor 8 zu klein.
@@ -184,13 +184,13 @@ Am Desktop-Client gibt es keinen Scanner. Dort das Kundenpaket benutzen.
 
 ### Kunden-PC einrichten
 
-Dafür das Kundenpaket nutzen: `../customer-package/`. Es installiert, trägt Server und Schlüssel ein, härtet das Gerät und setzt ein zufälliges dauerhaftes Passwort. `Install-RustDesk.cmd` richtet einen Arbeitsplatz ein (jede Verbindung wird am Gerät bestätigt), `Install-RustDesk-Server.cmd` einen Server (unbeaufsichtigt mit Passwort).
+Dafür das Kundenpaket nutzen: `deploy/customer-package/` (oder für Windows bevorzugt die nativen C++17-1-Klick-EXEs unter [[OneClick-Installer-Anleitung]]). Es installiert, trägt Server und Schlüssel ein, härtet das Gerät und setzt ein zufälliges dauerhaftes Passwort. `Install-RustDesk.cmd` richtet einen Arbeitsplatz ein (jede Verbindung wird am Gerät bestätigt), `Install-RustDesk-Server.cmd` einen Server (unbeaufsichtigt mit Passwort).
 
 Die Schritte einzeln von Hand (als Administrator, für einen Server):
 
 ```bat
 rustdesk.exe --silent-install
-cd "C:\Program Files\RustDesk"
+cd "%ProgramFiles%\RustDesk"
 rustdesk.exe --config "host=<server-adresse>,key=<kunden-key>"
 rustdesk.exe --option approve-mode password
 rustdesk.exe --option verification-method use-permanent-password

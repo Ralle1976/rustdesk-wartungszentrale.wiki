@@ -104,11 +104,15 @@ signtool.exe sign /fd SHA256 /tr http://timestamp.digicert.com /td SHA256 /a dis
 ## Mobile 1-Scan-Setup (Android & iOS) & Linux
 
 ```powershell
-# Offline-QR-Code (PNG/Terminal) für RustDesk Mobile App erzeugen
-node deploy/client-setup/make-setup-qr.mjs --server "wartung.example.com" --key "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+# Offline-QR-Code (PNG) für RustDesk Mobile App erzeugen
+node deploy/client-setup/make-setup-qr.mjs `
+  --host "wartung.example.com" `
+  --key "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=" `
+  --api "https://wartung-api.example.com" `
+  --out setup-qr.png
 ```
 
-Für Linux-Clients steht `deploy/client-setup/install-linux.sh` bereit (prüft Paketsignatur/SHA-256, richtet den Systemdienst ein und setzt dieselben Hardening-Regeln).
+Für Linux-Clients steht `deploy/customer-package/install-rustdesk-linux.sh` (samt Wrappern `Install-RustDesk-Workstation-Linux.sh` und `Install-RustDesk-Server-Linux.sh`) bereit — prüft Paket-SHA-256, richtet den Systemdienst ein und setzt dieselben Hardening-Regeln.
 
 ---
 
