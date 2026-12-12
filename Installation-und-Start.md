@@ -12,8 +12,8 @@ npm --prefix console run build  # Next.js 16 Production-Build
 ```
 
 ## 2. Server-Stack & Konsole per Docker Compose betreiben
-- **RustDesk Server (`hbbs`/`hbbr` `1.1.16`):** siehe [`deploy/rustdesk-server/README.md`](https://github.com/Ralle1976/rustdesk-wartungszentrale/blob/main/deploy/rustdesk-server/README.md)
-- **Konsole (`console/` + PostgreSQL):** siehe [`deploy/console-stack/README.md`](https://github.com/Ralle1976/rustdesk-wartungszentrale/blob/main/deploy/console-stack/README.md)
+- **RustDesk Server (`hbbs`/`hbbr` `1.1.16`):** siehe [`deploy/rustdesk-server/README.md`](Server-Stack-Deployment)
+- **Konsole (`console/` + PostgreSQL):** siehe [`deploy/console-stack/README.md`](Konsole-Deployment)
 
 ## 3. Native Windows 1-Klick-EXEs bauen (C++17 / CMake)
 ```powershell
@@ -30,4 +30,4 @@ node deploy/one-click-builder/build-oneclick.mjs `
   --embed-binary ".\downloads\rustdesk-1.5.3-x86_64.exe"
 ```
 
-Details inkl. Code-Signing über `signtool.exe` stehen in [`docs/INSTALLATION_ONECLICK.md`](https://github.com/Ralle1976/rustdesk-wartungszentrale/blob/main/docs/INSTALLATION_ONECLICK.md).
+Details inkl. Code-Signing über `signtool.exe` stehen in [`docs/INSTALLATION_ONECLICK.md`](OneClick-Installer-Anleitung).
